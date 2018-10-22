@@ -33,7 +33,7 @@ JWE -> JSON WEB Encryption
 JWT  -> Either signed or Encrypted -> JWT.io 
 
 
-
+JWT vs OAuth 2.0
 
 
 
