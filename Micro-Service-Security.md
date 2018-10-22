@@ -19,3 +19,21 @@ Security Tokens
 * SAML Token  -> SAML server
 
 * JWT Token  -> easily available
+
+
+JWA (JSON Web Algorithms)  -> Registry to specify the algorithm needed.
+
+JWS Format  -> Header , Payload, Signature
+
+JWS Compact Serialization  BASE64URL(header). BASE64URL(Payload). Signature  -> single string -> depende on payload size as well
+
+
+JWE -> JSON WEB Encryption 
+
+JWT  -> Either signed or Encrypted -> JWT.io 
+
+
+
+
+
+
