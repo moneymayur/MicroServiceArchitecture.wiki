@@ -36,4 +36,5 @@ JWT  -> Either signed or Encrypted -> JWT.io
 JWT vs OAuth 2.0
 
 
+OpenID
 
