@@ -6,3 +6,5 @@
 
 
 @PreAuthorize()  -> for authorization Spring Annotation
+
+@EnableResourceServer -> 
