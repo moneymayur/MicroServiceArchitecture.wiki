@@ -18,7 +18,7 @@ Payment Service      transaction Service   Authentication Service
 
 
 
-#CAP Theorem
+# CAP Theorem
 
 You can have any two of the following
 
